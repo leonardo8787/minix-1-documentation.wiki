@@ -40,15 +40,30 @@ Para a instalação do Minix 3, utilizaremos o Virtual Box como máquina virtual
 
 <h3> 2 Etapa - Com a nossa máquina virtual já criada, iremos iniciar a configuração do nosso S.O</h3>
 
-
+### 2.1 A opção que escolheremos será a 1.REgular MINIX 3
 ![1](https://user-images.githubusercontent.com/78819692/195178845-77ece9b4-2e54-4421-93bc-240a4217308c.png)
 
+### 2.2 Em login: digitaremos 'root' e ENTER
 ![2](https://user-images.githubusercontent.com/78819692/195178860-97ff7141-dbf5-4339-915d-a83a4fb15572.png)
 
+### 2.3 Em seguida daremos o comando de 'setup'
 ![3](https://user-images.githubusercontent.com/78819692/195178876-3379cf0f-1a6d-4762-b60e-684f7fc9551b.png)
 
+### 2.4 Pressionaremos ENTER para seguir com a iniciação default
 ![4](https://user-images.githubusercontent.com/78819692/195178899-ae7a1ed8-cdd8-4f1e-b77f-5493cd832ca4.png)
 
+### 2.5 Nessa etapa, selecionaremos qual o modelo do teclado, digitaremos 'abnt2'
 ![5](https://user-images.githubusercontent.com/78819692/195178918-2a7173c9-3df1-4053-b066-2c2453ac45dc.png)
 
+### 2.6 Essa etapa é referente a partição, como utilizaremos a configuração default, pressionaremos ENTER para continuar
+
 ![6](https://user-images.githubusercontent.com/78819692/195178926-455a698e-54d5-486d-9366-141f77595139.png)
+
+### 2.7 Em uma próxima etapa, pressionaremos ENTER sobre o bloco de Sistemas e configuração da rede
+
+![25](https://user-images.githubusercontent.com/78819692/195183711-164ad0b6-0db4-46fa-9065-96fe3ed86230.png)
+
+![image](https://user-images.githubusercontent.com/78819692/195183789-2df412d9-c438-4558-889b-e08ed9425701.png)
+
+
+- Após essas configurações, ja teremos nosso sistema operacional instalado e pronto para receber os próximos comandos 
