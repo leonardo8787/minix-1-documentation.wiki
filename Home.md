@@ -2,7 +2,6 @@
  MINIX 3 | Guia
 </h1>
 
-<h1></h1>
 
 * [Sobre](#Sobre)
 * [Instalação](#Instalação)
