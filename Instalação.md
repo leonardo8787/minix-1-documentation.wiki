@@ -37,3 +37,18 @@ Para a instalação do Minix 3, utilizaremos o Virtual Box como máquina virtual
 ### 1.7
 
 ![image](https://user-images.githubusercontent.com/78819692/195177150-fb7bfdd2-1037-4f0c-97e7-a529b717923f.png)
+
+<h3> 2 Etapa - Com a nossa máquina virtual já criada, iremos iniciar a configuração do nosso S.O</h3>
+
+
+![1](https://user-images.githubusercontent.com/78819692/195178845-77ece9b4-2e54-4421-93bc-240a4217308c.png)
+
+![2](https://user-images.githubusercontent.com/78819692/195178860-97ff7141-dbf5-4339-915d-a83a4fb15572.png)
+
+![3](https://user-images.githubusercontent.com/78819692/195178876-3379cf0f-1a6d-4762-b60e-684f7fc9551b.png)
+
+![4](https://user-images.githubusercontent.com/78819692/195178899-ae7a1ed8-cdd8-4f1e-b77f-5493cd832ca4.png)
+
+![5](https://user-images.githubusercontent.com/78819692/195178918-2a7173c9-3df1-4053-b066-2c2453ac45dc.png)
+
+![6](https://user-images.githubusercontent.com/78819692/195178926-455a698e-54d5-486d-9366-141f77595139.png)
