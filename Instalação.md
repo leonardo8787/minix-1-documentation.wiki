@@ -14,14 +14,26 @@ Para a instalação do Minix 3, utilizaremos o Virtual Box como máquina virtual
 
 ![image](https://user-images.githubusercontent.com/78819692/195176575-a6d2b145-c867-4722-9a21-f5014f0f29d3.png)
 
+### 1.2
+
 ![image](https://user-images.githubusercontent.com/78819692/195176772-8eed1d5e-8399-4268-acb1-50e32bb7d387.png)
+
+### 1.3
 
 ![image](https://user-images.githubusercontent.com/78819692/195176899-761ee8a9-22c1-4283-b179-bd86b50c359d.png)
 
+### 1.4
+
 ![image](https://user-images.githubusercontent.com/78819692/195176952-8493572c-fa51-4302-aaee-f5087ae9b460.png)
+
+### 1.5
 
 ![image](https://user-images.githubusercontent.com/78819692/195177009-a324716b-3697-40d8-88a8-10bf2f862a65.png)
 
+### 1.6
+
 ![image](https://user-images.githubusercontent.com/78819692/195177054-4c800857-f0dd-43cb-8032-14465958437e.png)
+
+### 1.7
 
 ![image](https://user-images.githubusercontent.com/78819692/195177150-fb7bfdd2-1037-4f0c-97e7-a529b717923f.png)
