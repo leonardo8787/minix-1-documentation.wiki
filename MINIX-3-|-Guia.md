@@ -94,6 +94,7 @@ Quando ocorre uma interrupção, ela é convertida em um nível baixo para uma n
 
 ## Instalação
 
+[Instalação utilizando máquina virtual](https://github.com/leonardo8787/minix-1-documentation/wiki/Instala%C3%A7%C3%A3o)
 
 ## Noções básicas de Minix
 
