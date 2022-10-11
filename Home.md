@@ -1,5 +1,3 @@
-# minix-1-documentation-and-change-politcs
-Official MINIX sources - Automatically replicated from gerrit.minix3.org
 <h1 align="center"> 
  MINIX 3 | Guia
 </h1>
