@@ -94,6 +94,18 @@ Quando ocorre uma interrupção, ela é convertida em um nível baixo para uma n
 
 ## Instalação
 
+Para a instalação do Minix 3, utilizaremos o Virtual Box como máquina virtual. Assim, mostraremos cada etapa para realizar desde do processo de baixar a iso do Minix até a instalação de fato do S.O na máquina virtual.
+
+[Link para download da iso do Minix 3 ][[www:download:start [Wiki] (minix3.org)](https://wiki.minix3.org/doku.php?id=www:download:start))
+
+- 1 Etapa - Instalação da imagem do Minix e processos no Virtual Box
+
+![image](https://user-images.githubusercontent.com/78819692/195176112-59bc5708-d9fd-481c-832d-fd4026f43cef.png)
+- Com o Virtual Box já aberto, iremos acessar o “Novo” para podermos criar e dar prosseguimento na configuração da nossa máquina
+
+
+
+
 ## Noções básicas de Minix
 
 A idéia inicial do Minix era ser um clone do Unix. Desta forma, os comandos básicos do Minix são os mesmos disponíveis em sistemas Unix como, por exemplo no Linux. Os dois principais editores de arquivos do Minix são o <strong>vi</strong> e o <strong>elle</strong> (ELLE Looks Like Emacs). Um manual de referência para o vi pode ser obtido em [drumlin](http://drumlin.thehutt.org/vi).
