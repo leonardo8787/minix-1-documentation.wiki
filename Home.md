@@ -2,10 +2,6 @@
  MINIX 3 | Guia
 </h1>
 
-<h4 align="center">	
-  Esse projeto é referente a um guia/documentação do sistema operacional Minix 3 ...<p>
-  Código do MINIX: https://github.com/Stichting-MINIX-Research-Foundation/minix<p>
-</h4>
 <h1></h1>
 
 * [Sobre](#Sobre)
