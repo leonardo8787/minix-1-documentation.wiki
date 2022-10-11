@@ -10,8 +10,9 @@ Para a instalação do Minix 3, utilizaremos o Virtual Box como máquina virtual
 
 * Configuração que iniciaremos a nossa máquina: 
 
-###1.1
-[image](https://user-images.githubusercontent.com/78819692/195176575-a6d2b145-c867-4722-9a21-f5014f0f29d3.png)
+### 1.1
+
+![image](https://user-images.githubusercontent.com/78819692/195176575-a6d2b145-c867-4722-9a21-f5014f0f29d3.png)
 
 ![image](https://user-images.githubusercontent.com/78819692/195176772-8eed1d5e-8399-4268-acb1-50e32bb7d387.png)
 
