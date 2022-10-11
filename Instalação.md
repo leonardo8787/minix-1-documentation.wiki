@@ -1,1 +1,25 @@
-TEste
+
+Para a instalação do Minix 3, utilizaremos o Virtual Box como máquina virtual. Assim, mostraremos cada etapa para realizar desde do processo de baixar a iso do Minix até a instalação de fato do S.O na máquina virtual.
+
+[Link para download da iso do Minix 3 ](https://wiki.minix3.org/doku.php?id=www:download:start)
+
+<h3> 1 Etapa - Instalação da imagem do Minix e processos no Virtual Box </h3>
+
+![image](https://user-images.githubusercontent.com/78819692/195176112-59bc5708-d9fd-481c-832d-fd4026f43cef.png)
+- Com o Virtual Box já aberto, iremos acessar o “Novo” para podermos criar e dar prosseguimento na configuração da nossa máquina
+
+* Configuração que iniciaremos a nossa máquina
+
+![image](https://user-images.githubusercontent.com/78819692/195176575-a6d2b145-c867-4722-9a21-f5014f0f29d3.png)
+
+![image](https://user-images.githubusercontent.com/78819692/195176772-8eed1d5e-8399-4268-acb1-50e32bb7d387.png)
+
+![image](https://user-images.githubusercontent.com/78819692/195176899-761ee8a9-22c1-4283-b179-bd86b50c359d.png)
+
+![image](https://user-images.githubusercontent.com/78819692/195176952-8493572c-fa51-4302-aaee-f5087ae9b460.png)
+
+![image](https://user-images.githubusercontent.com/78819692/195177009-a324716b-3697-40d8-88a8-10bf2f862a65.png)
+
+![image](https://user-images.githubusercontent.com/78819692/195177054-4c800857-f0dd-43cb-8032-14465958437e.png)
+
+![image](https://user-images.githubusercontent.com/78819692/195177150-fb7bfdd2-1037-4f0c-97e7-a529b717923f.png)
